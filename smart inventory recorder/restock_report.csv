@@ -1,0 +1,7 @@
+Item,Quantity,Threshold,StockPercent,Priority,Reorder
+Rice,25,60,41.67,Low,95
+Milk Powder,8,25,32.0,Low,42
+Oil,30,50,60.0,Low,70
+Soap,6,20,30.0,Low,34
+Shampoo,2,18,11.11,Critical,34
+Salt,15,20,75.0,Low,25

@@ -1,0 +1,10 @@
+
+============================================================
+2026-07-27 12:36:23.861100
+Products Requiring Restock : 6
+Rice | Low | 95 units
+Milk Powder | Low | 42 units
+Oil | Low | 70 units
+Soap | Low | 34 units
+Shampoo | Critical | 34 units
+Salt | Low | 25 units
